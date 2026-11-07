@@ -1,0 +1,15 @@
+# ---------------------------------------------------------------------------
+# Awards & honors, newest first. `description` is Markdown.
+# ---------------------------------------------------------------------------
+
+- title: Student Grant
+  date: May 2026
+  description: Awarded a Student Travel Grant for ICASSP 2026.
+
+- title: SER Challenge
+  date: Aug 2025
+  description: Rank 1st in attribute prediction and 2nd in category prediction on the Speech Emotion Recognition in Naturalistic Conditions Challenge.
+
+- title: Student Grant
+  date: Aug 2023
+  description: Awarded a Student Travel Grant for Interspeech 2023.

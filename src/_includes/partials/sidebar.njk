@@ -1,0 +1,39 @@
+{#
+  The fixed left panel: photo, name, affiliation, site nav, contact links,
+  theme toggle and footer. It is the whole chrome of the site — there is no
+  separate header or page footer.
+#}
+{% import "partials/icons.njk" as icons %}
+
+<aside class="sidebar">
+    <img class="sidebar__photo" src="{{ site.photo }}" alt="{{ site.name }}" width="122" height="122">
+
+    <h1 class="sidebar__name"><a href="/index.html">{{ site.name }}</a></h1>
+    {% if site.pronunciation %}
+    <p class="sidebar__pron">{{ site.pronunciation }}</p>
+    {% endif %}
+    <p class="sidebar__role">{{ site.role }}<b>{{ site.affiliation }}</b></p>
+
+    <nav class="sidebar__group sidebar__nav" aria-label="Main">
+        {% for item in site.nav %}
+        <a href="{{ item.url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.text }}</a>
+        {% endfor %}
+    </nav>
+
+    <div class="sidebar__group">
+        {% for link in site.social %}
+        <a href="{{ link.url }}"{% if link.kind != "email" %} target="_blank" rel="noopener noreferrer"{% endif %}>
+            <span>{{ link.label }}</span>{% if link.hint %}<span class="hint">{{ link.hint }}</span>{% endif %}
+        </a>
+        {% endfor %}
+    </div>
+
+    <div class="sidebar__foot">
+        <button class="theme-toggle" type="button" aria-label="Switch theme">
+            {{ icons.sun("icon-sun") }}{{ icons.moon("icon-moon") }}
+            <span class="t-light">Light</span><span class="t-dark">Dark</span>
+        </button>
+        <p>&copy; <span data-current-year>{{ "" | year }}</span> {{ site.name }}.<br>All rights reserved.</p>
+        <p>Last updated {{ site.lastUpdated }}</p>
+    </div>
+</aside>

@@ -1,0 +1,12 @@
+# Build output
+_site/
+
+# Dependencies
+node_modules/
+
+# Eleventy cache
+.cache/
+
+# macOS
+.DS_Store
+**/.DS_Store

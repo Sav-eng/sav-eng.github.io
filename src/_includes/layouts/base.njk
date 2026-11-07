@@ -1,0 +1,19 @@
+{# The shell every page is built on: sidebar on the left, content on the right. #}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{% include "partials/head.njk" %}
+</head>
+<body>
+
+<div class="layout">
+{% include "partials/sidebar.njk" %}
+
+    <main class="content">
+{{ content | safe }}
+    </main>
+</div>
+
+<script src="/assets/js/main.js" defer></script>
+</body>
+</html>

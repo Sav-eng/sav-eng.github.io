@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------------------
+# Site-wide settings. Edit these and every page picks the change up.
+# ---------------------------------------------------------------------------
+
+name: Thanathai Lertpetchpun
+url: https://sav-eng.github.io
+description: >-
+  Thanathai Lertpetchpun is a PhD student in Electrical and Computer
+  Engineering at the University of Southern California, working on speech
+  processing: speaker and emotion recognition, text-to-speech, accent
+  conversion, and anti-spoofing.
+
+# Shown in small italics under the name on the home page.
+pronunciation: tʰánátʰāj lɤ̂tpʰétpʰān
+role: PhD Student in Electrical and Computer Engineering
+affiliation: University of Southern California
+photo: /me.jpg
+
+# Month + year printed in the footer of every page.
+# Bump this whenever you change the site.
+lastUpdated: Nov 2026
+
+nav:
+  - text: Home
+    url: /index.html
+  - text: Publications
+    url: /publications.html
+
+# Links listed in the sidebar. `label` is the row, `hint` is the quiet text
+# on the right. `kind: email` is the only one that is not opened in a new tab.
+social:
+  - kind: email
+    label: Email
+    hint: lertpetc@usc.edu
+    url: mailto:lertpetc@usc.edu
+  - kind: link
+    label: Google Scholar
+    hint: ↗
+    url: https://scholar.google.com/citations?user=QfxNp1kAAAAJ&hl=en&authuser=1
+  - kind: link
+    label: GitHub
+    hint: ↗
+    url: https://github.com/Sav-eng
+  - kind: link
+    label: LinkedIn
+    hint: ↗
+    url: https://www.linkedin.com/in/thanathai-lertpetchpun-201653177/
+  - kind: document
+    label: Curriculum Vitae
+    hint: PDF
+    url: /CV.pdf

@@ -1,0 +1,10 @@
+# ---------------------------------------------------------------------------
+# Academic service section on the home page.
+# ---------------------------------------------------------------------------
+
+intro: "Reviewer for the following venues:"
+
+venues:
+  - Interspeech 2026
+  - IEEE Spoken Language Technology Workshop (SLT) 2026
+  - COLM ReData Workshop 2026

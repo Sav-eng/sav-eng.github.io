@@ -1,0 +1,31 @@
+---
+layout: layouts/base.njk
+title: Publications | Thanathai Lertpetchpun
+description: Peer-reviewed papers and preprints by Thanathai Lertpetchpun on speech processing.
+permalink: /publications.html
+---
+{# The list itself lives in src/_data/publications.yaml, grouped here by year. #}
+
+<div class="page-head">
+    <h1>Publications</h1>
+    <p class="label">{{ publications | length }} entries · * denotes equal contribution</p>
+</div>
+
+{% for group in publications | groupByYear %}
+<section class="pub-year">
+    <h2>{{ group.year }}</h2>
+    {% for pub in group.items %}
+    <article class="pub">
+        <h3 class="pub__title">
+            {%- if pub.url -%}
+            <a href="{{ pub.url }}" target="_blank" rel="noopener noreferrer">{{ pub.title }}</a>{{ pub.titleSuffix }}
+            {%- else -%}
+            {{ pub.title }}{{ pub.titleSuffix }}
+            {%- endif -%}
+        </h3>
+        <p class="pub__authors">{{ pub.authors | highlightAuthor(site.name) | safe }}</p>
+        <p class="pub__venue">{{ pub.venue }}</p>
+    </article>
+    {% endfor %}
+</section>
+{% endfor %}

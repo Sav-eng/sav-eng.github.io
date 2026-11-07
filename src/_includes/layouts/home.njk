@@ -1,0 +1,86 @@
+---
+layout: layouts/base.njk
+---
+{#
+  Home page. The sidebar carries the name, photo and links; this file is just
+  the content column. "About Me" is the Markdown body of src/index.md, the
+  rest comes from src/_data/*.yaml.
+#}
+
+<section class="section" id="about">
+    <h2>About Me</h2>
+    <div class="prose">
+        <p>{{ tagline | mdi | safe }}</p>
+{{ content | safe }}
+    </div>
+</section>
+
+<section class="section" id="news">
+    <h2>News</h2>
+    <ul class="news">
+        {% for item in news %}
+        <li>
+            <span class="date">{{ item.date }}</span>
+            <span>{{ item.text | mdi | safe }}</span>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+
+<section class="section" id="projects">
+    <h2>Projects</h2>
+    <div class="projects-wrap">
+        <div class="projects" tabindex="0" role="region" aria-label="Projects — scroll sideways to see more">
+        {% for project in projects %}
+        <article class="project">
+            <h3>{{ project.title }}</h3>
+            <p class="project__period">{{ project.period }}{% if project.affiliation %} · {{ project.affiliation }}{% endif %}</p>
+            <ul>
+                {% for bullet in project.bullets %}
+                <li>{{ bullet | mdi | safe }}</li>
+                {% endfor %}
+            </ul>
+            {% if project.tags %}
+            <div class="project__tags">
+                {% for tag in project.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+            </div>
+            {% endif %}
+        </article>
+        {% endfor %}
+        </div>
+
+        <div class="slider-nav">
+            <button class="slider-btn" type="button" data-slide="prev" aria-label="Previous project">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+            </button>
+            <button class="slider-btn" type="button" data-slide="next" aria-label="Next project">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+            </button>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="awards">
+    <h2>Awards &amp; Honors</h2>
+    <ul class="awards">
+        {% for award in awards %}
+        <li>
+            <h3>{{ award.title }}</h3>
+            <span class="date">{{ award.date }}</span>
+            <p>{{ award.description | mdi | safe }}</p>
+        </li>
+        {% endfor %}
+    </ul>
+</section>
+
+<section class="section" id="service">
+    <h2>Academic Service</h2>
+    <div class="prose">
+        <p>{{ service.intro | mdi | safe }}</p>
+        <ul class="service-list">
+            {% for venue in service.venues %}
+            <li>{{ venue | mdi | safe }}</li>
+            {% endfor %}
+        </ul>
+    </div>
+</section>

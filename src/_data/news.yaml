@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------------------
+# News items, newest first. `text` is Markdown, so links and **bold** work.
+# To add an entry, copy the two lines of an existing one and edit them.
+# ---------------------------------------------------------------------------
+
+- date: Sep 2026
+  text: One paper was accepted to DMLR (Data-centric Machine Learning Research)!
+
+- date: Sep 2026
+  text: Two papers were accepted to SLT 2026!
+
+- date: Jul 2026
+  text: One paper was accepted to the Workshop on Responsibly Enabling Data for Foundation Models (ReData) at COLM 2026!
+
+- date: Jul 2026
+  text: One paper was accepted to Interspeech 2026!
+
+- date: Apr 2026
+  text: One paper was accepted to KDD 2026!
+
+- date: Jan 2026
+  text: Three papers were accepted to ICASSP 2026
+
+- date: Aug 2025
+  text: Three papers were accepted to Interspeech 2025!
+
+- date: Aug 2023
+  text: One paper was accepted to Interspeech 2023!

@@ -1,0 +1,43 @@
+# ---------------------------------------------------------------------------
+# Projects shown as cards on the home page, in this order.
+# `bullets` entries are Markdown, so [text](url) links work — they are used
+# below to point each result at the paper it came from.
+# `tags` are the small labels along the bottom of the card.
+# ---------------------------------------------------------------------------
+
+- title: "Speaker Trait Evaluation (ARTS)"
+  period: May 2025 - Present
+  affiliation: USC - JHU - Meaning Company
+  bullets:
+    - Benchmark and propose a novel approach to measure pronunciation accuracy.
+    - Proposed a speaker poisoning framework that erases a target speaker's voice-cloning capability in zero-shot TTS to protect against unauthorized voice generation. (1 [COLM ReData Workshop 2026 publication](https://arxiv.org/pdf/2603.07551))
+    - Developed frameworks to develop state-of-the-art speech emotion recognition (SER) for predicting both [emotional attributes](https://www.isca-archive.org/interspeech_2025/lertpetchpun25_interspeech.pdf) and [categorical emotions](https://www.isca-archive.org/interspeech_2025/feng25_interspeech.pdf). They achieved 1st rank in emotional attributes and 2nd rank in categorical attributes in Naturalistic Conditions Challenge (2 Interspeech2025 publications)
+  tags:
+    - Speech Emotion Recognition
+    - Speech Privacy
+    - Pronunciation Accuracy
+
+- title: "Controlled Text-to-Speech (ARTS)"
+  period: Oct 2024 - Present
+  affiliation: USC - JHU - Meaning Company
+  bullets:
+    - Proposed [Accent Vector](https://arxiv.org/pdf/2603.07534), a controllable accent manipulation method for multilingual TTS that requires no accented training data.
+    - Developing [learning-free framework](https://arxiv.org/pdf/2603.07550) for multilingual TTS on British, Spanish, and Indian Accent.
+    - Analyzed the effect of speaker embedding on accent strength using phonemes rules to control the effect. (1 [ICASSP2026 publication](https://ieeexplore.ieee.org/document/11462045))
+
+  tags:
+    - Accent Conversion
+    - Speech Emotion Recognition
+    - TTS
+    - Speech Security
+
+- title: Speaker Recognition and Anti-spoofing System
+  period: Aug 2022 - May 2024
+  affiliation: Chulalongkorn University
+  bullets:
+    - Proposed an approach to amplify artifacts in spoofed utterances using speech enhancement and show its robustness on different countermeasures and speech enhancement models (1 [Interspeech2025 publication](https://www.isca-archive.org/interspeech_2025/trachu25_interspeech.pdf)).
+    - Proposed a new normalization layer to address the problem of mismatched emotions and languages in speaker verification. (1 [Interspeech2023 publication](https://www.isca-archive.org/interspeech_2023/lertpetchpun23_interspeech.pdf)).
+  tags:
+    - Speaker Recognition
+    - Anti-spoofing
+    - Speech Enhancement

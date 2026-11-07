@@ -1,0 +1,43 @@
+{#
+  Everything inside <head>.
+
+  No CSS framework: main.css is hand-written and is the only stylesheet.
+  Dark is the default theme, so the inline script only has to act when the
+  visitor has previously chosen light. It must stay inline and run before the
+  body paints, or the page flashes.
+#}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+
+<title>{{ title }}</title>
+<meta name="description" content="{{ description | default(site.description) }}">
+<meta name="author" content="{{ site.name }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url }}">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description | default(site.description) }}">
+<meta property="og:url" content="{{ site.url }}{{ page.url }}">
+<meta property="og:image" content="{{ site.url }}{{ site.photo }}">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/me.jpg">
+
+<script>
+    // Dark is the default; only a saved "light" choice changes anything.
+    (function () {
+        try {
+            if (localStorage.getItem("theme") === "light") {
+                document.documentElement.setAttribute("data-theme", "light");
+            }
+        } catch (e) {}
+    })();
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/assets/css/main.css">
