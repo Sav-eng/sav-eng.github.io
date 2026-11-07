@@ -1,28 +1,29 @@
 # ---------------------------------------------------------------------------
 # News items, newest first. `text` is Markdown, so links and **bold** work.
 # To add an entry, copy the two lines of an existing one and edit them.
+# Link a paper with [short name](url) — use the same url as in publications.yaml.
 # ---------------------------------------------------------------------------
 
 - date: Sep 2026
-  text: One paper was accepted to DMLR (Data-centric Machine Learning Research)!
+  text: One paper was accepted to DMLR (Data-centric Machine Learning Research)! ([Vox-Profile](https://openreview.net/forum?id=qmGQoZfkEN))
 
 - date: Sep 2026
-  text: Two papers were accepted to SLT 2026!
+  text: Two papers were accepted to SLT 2026! ([Speaker Poisoning](https://arxiv.org/pdf/2603.07551), [Adversarial ASR Robustness](https://arxiv.org/pdf/2603.09034))
 
 - date: Jul 2026
-  text: One paper was accepted to the Workshop on Responsibly Enabling Data for Foundation Models (ReData) at COLM 2026!
+  text: One paper was accepted to the Workshop on Responsibly Enabling Data for Foundation Models (ReData) at COLM 2026! ([Speaker Poisoning](https://arxiv.org/pdf/2603.07551))
 
 - date: Jul 2026
-  text: One paper was accepted to Interspeech 2026!
+  text: One paper was accepted to Interspeech 2026! ([Sparse Autoencoders for Neural Audio Codecs](https://www.isca-archive.org/interspeech_2026/wang26n_interspeech.pdf))
 
 - date: Apr 2026
-  text: One paper was accepted to KDD 2026!
+  text: One paper was accepted to KDD 2026! ([Voxlect](https://dl.acm.org/doi/10.1145/3770854.3785687))
 
 - date: Jan 2026
-  text: Three papers were accepted to ICASSP 2026
+  text: Three papers were accepted to ICASSP 2026 ([Phonological Rule Interactions](https://ieeexplore.ieee.org/document/11462045), [ARTI-6](https://ieeexplore.ieee.org/document/11461617), [VoxGuard](https://ieeexplore.ieee.org/document/11464033))
 
 - date: Aug 2025
-  text: Three papers were accepted to Interspeech 2025!
+  text: Three papers were accepted to Interspeech 2025! ([Emotional Attribute Prediction](https://www.isca-archive.org/interspeech_2025/lertpetchpun25_interspeech.pdf), [Categorized Emotion Prediction](https://www.isca-archive.org/interspeech_2025/feng25_interspeech.pdf), [Amplifying Artifacts](https://www.isca-archive.org/interspeech_2025/trachu25_interspeech.pdf))
 
 - date: Aug 2023
-  text: One paper was accepted to Interspeech 2023!
+  text: One paper was accepted to Interspeech 2023! ([Instance-based Temporal Normalization](https://www.isca-archive.org/interspeech_2023/lertpetchpun23_interspeech.pdf))
