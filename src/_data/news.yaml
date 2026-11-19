@@ -4,6 +4,9 @@
 # Link a paper with [short name](url) — use the same url as in publications.yaml.
 # ---------------------------------------------------------------------------
 
+- date: Nov 2026
+  text: One paper was accepted to TASLP (IEEE Transactions on Audio, Speech and Language Processing)! ([Cold Diffusion for Speech Enhancement](https://ieeexplore.ieee.org/document/11716178))
+
 - date: Sep 2026
   text: One paper was accepted to DMLR (Data-centric Machine Learning Research)! ([Vox-Profile](https://openreview.net/forum?id=qmGQoZfkEN))
 
